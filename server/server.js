@@ -14,7 +14,7 @@ const app = express();
 /* -------------------- CORS -------------------- */
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://citizen-desk-client.vercel.app",
+  "https://citizendesk.vercel.app",
 ];
 
 const corsOptions = {
